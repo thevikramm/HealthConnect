@@ -1,6 +1,10 @@
 # HealthConnect - Multilingual Rural Healthcare Chatbot MVP
 
 A fully functional web-based healthcare chatbot providing medical advice, preventive tips, and vaccination schedules in English, Tamil, and Hindi. Built for rural and urban communities with a focus on accessibility and multilingual support.
+Author: Sujan Pranav  
+Degree: B.Tech Information Technology  
+Institute: Bannari Amman Institute of Technology
+
 
 ## 🚀 Live Demo
 
@@ -234,5 +238,6 @@ This MVP serves as a foundation for a larger healthcare initiative. The codebase
 Open source project aimed at improving rural healthcare accessibility.
 
 ---
+
 
 **HealthConnect** - Bridging the healthcare information gap with AI-powered multilingual assistance. 🏥💙
